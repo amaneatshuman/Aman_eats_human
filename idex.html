@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Details</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #e67e22;
+            --bg-color: #f8f9fa;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .portfolio-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), #34495e);
+            color: #fff;
+            padding: 40px 20px;
+            text-align: center;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            color: var(--primary-color);
+            border-left: 4px solid var(--accent-color);
+            padding-left: 10px;
+            margin-top: 0;
+        }
+
+        .contact-section {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: var(--primary-color);
+            color: #fff;
+            border-radius: 12px;
+        }
+
+        .contact-section a {
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+    </style>
+</head>
+<body>
+
+<div class="portfolio-container">
+    <header>
+        <h1>Abdullah Aman</h1>
+    </header>
+
+    <div class="grid">
+        <div class="card">
+            <h2>About Me</h2>
+            <p>Welcome to my personal website. I am a student of HSC first year in Cant public school and college. I like dogs and cats, especially I'm a dog person, but I have three cats in my house. I love to rescue animals and love to feed them. I also love to play games, study, and read books.</p>
+        </div>
+    </div>
+
+    <div class="contact-section">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:Abdullah11062009@icloud.com">Abdullah11062009@icloud.com</a></p>
+    </div>
+</div>
+
+</body>
+</html>
